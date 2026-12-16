@@ -4,11 +4,11 @@
 
 ### Group Project
 
-![OutRun Start Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Startscreen.jpg)
+![OutRun Start Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Startscreen.jpg?raw=true)
 
 [Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
 
-![OutRun Active Gameplay Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Activegameplay.jpg)
+![OutRun Active Gameplay Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Activegameplay.jpg?raw=true)
 [Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
 
 ![OutRun End Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Endscreen.jpg?raw=true)
