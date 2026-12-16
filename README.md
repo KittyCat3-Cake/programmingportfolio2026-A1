@@ -2,6 +2,12 @@
 
 ## Term 1 Projects
 
+### Group Project
+
+![OutRun Game](https://github.com/KittyCat3-Cake/programmingportfolio2026-A1/blob/main/images/calc2026.png?raw=true)
+
+[Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi)
+
 ### Calculator 2026
 
 ![Calculator2026](https://github.com/KittyCat3-Cake/programmingportfolio2026-A1/blob/main/images/calc2026.png?raw=true)
