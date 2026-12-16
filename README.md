@@ -4,9 +4,15 @@
 
 ### Group Project
 
-![OutRun Game](https://github.com/KittyCat3-Cake/programmingportfolio2026-A1/blob/main/images/calc2026.png?raw=true)
+![OutRun Start Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Startscreen.jpg)
 
-[Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi)
+[Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
+
+![OutRun Active Gameplay Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Activegameplay.jpg)
+[Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
+
+![OutRun End Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Endscreen.jpg)
+[Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
 
 ### Calculator 2026
 
