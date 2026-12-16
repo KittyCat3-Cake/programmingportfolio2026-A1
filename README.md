@@ -11,7 +11,7 @@
 ![OutRun Active Gameplay Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Activegameplay.jpg)
 [Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
 
-![OutRun End Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Endscreen.jpg)
+![OutRun End Screen](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/blob/main/images/Endscreen.jpg?raw=true)
 [Link to Source Code](https://github.com/EmeryCcc111/OutRun-Emery-Nidhi/tree/main/src/OutRun)
 
 ## Overview
